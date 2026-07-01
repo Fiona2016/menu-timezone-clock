@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Build / distribution artifacts
+dist/
+*.zip
